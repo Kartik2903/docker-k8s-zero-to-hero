@@ -50,14 +50,14 @@
 ## Section C: Docker Hands-On (30 Marks)
 
 ### Q1. Container Lifecycle & Logs (15 Marks)
-1. Run an `nginx:alpine` container in detached mode named `exam-web`, mapping host port `8081` to container port `80`. *(2 marks)*
-2. Verify the container is running and test it with `curl http://localhost:8081` (or your browser). *(1 mark)*
-3. Display the last 5 lines of logs from `exam-web`. *(2 marks)*
+1. Run an `nginx:alpine` container in detached mode named `exam-web`, mapping host port `8081` to container port `80`. *(5 marks)*
+2. Verify the container is running and test it with `curl http://localhost:8081` (or your browser). *(5 mark)*
+3. Display the last 5 lines of logs from `exam-web`. *(5 marks)*
 
 ### Q2. Exec, Inspect & Cleanup (15 Marks)
-1. Run a command inside the running `exam-web` container to print its hostname. *(2 marks)*
-2. Use `docker inspect` to find the container's IP address. *(1 mark)*
-3. Stop and remove `exam-web` cleanly. *(2 marks)*
+1. Run a command inside the running `exam-web` container to print its hostname. *(5 marks)*
+2. Use `docker inspect` to find the container's IP address. *(5 mark)*
+3. Stop and remove `exam-web` cleanly. *(5 marks)*
 
 ### Q3. Build & Run a Custom Image ( Excercise)
 Create a directory `docker-exam` containing an `index.html` file with the text `Hello from DevOps Exam`.
